@@ -15,7 +15,7 @@
     - [`Weekly Report`](https://github.com/cobeo2004/cos30018/blob/main/Week1/Week%201%20Report.pdf)
 - `W4 - Task B.2: Data Processing I`:
     - Source code for [`v0.2`](https://github.com/cobeo2004/cos30018/tree/main/Week2/v0.2).
-    - [`Weekly Report`](https://github.com/cobeo2004/cos30018/blob/main/Week2/Week%202%20Report.pdf)
+    - [`Weekly Report`](https://github.com/cobeo2004/cos30018/blob/main/Week2/Report/Week%202%20Report.pdf)
 
 
 ## Technology
