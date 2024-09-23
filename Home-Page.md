@@ -16,12 +16,15 @@
 - `W4 - Task B.2: Data Processing I`:
     - Source code for [`v0.2`](https://github.com/cobeo2004/cos30018/tree/main/Week2/v0.2).
     - [`Weekly Report`](https://github.com/cobeo2004/cos30018/blob/main/Week2/Report/Week%202%20Report.pdf)
-- `W5 - Task B.2: Data Processing II`:
+- `W5 - Task B.3: Data Processing II`:
     - Source code for [`v0.2`](https://github.com/cobeo2004/cos30018/tree/main/Week3/v0.2).
     - [`Weekly Report`](https://github.com/cobeo2004/cos30018/blob/main/Week3/Report/Week%203%20Report.pdf)
-- `W6 - Task B.3: Machine Learning 1`:
-    - Source code for [`v0.2`](https://github.com/cobeo2004/cos30018/tree/main/Week4/v0.2).
+- `W6 - Task B.4: Machine Learning I`:
+    - Source code for [`v0.3`](https://github.com/cobeo2004/cos30018/tree/main/Week4/v0.2).
     - [`Weekly Report`](https://github.com/cobeo2004/cos30018/blob/main/Week4/Report/Week%204%20Report.pdf)
+- `W7 - Task B.5: Machine Learning II`:
+    - Source code for [`v0.4`](https://github.com/cobeo2004/cos30018/tree/main/Week5/v0.4).
+    - [`Weekly Report`](https://github.com/cobeo2004/cos30018/blob/main/Week5/Report/Week%205%20Report.pdf)
 
 ## Technology
 - [`Python V3.11+`](https://www.python.org/) as the main **programming langauge**.
