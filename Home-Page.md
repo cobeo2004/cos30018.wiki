@@ -25,6 +25,9 @@
 - `W7 - Task B.5: Machine Learning II`:
     - Source code for [`v0.4`](https://github.com/cobeo2004/cos30018/tree/main/Week5/v0.4).
     - [`Weekly Report`](https://github.com/cobeo2004/cos30018/blob/main/Week5/Report/Week%205%20Report.pdf)
+- `W9 - Task B.6: Machine Learning III`:
+    - Source code for [`v0.5`](https://github.com/cobeo2004/cos30018/tree/main/Week6/v0.5).
+    - [`Weekly Report`](https://github.com/cobeo2004/cos30018/blob/main/Week6/Report/Week%206%20Report.pdf)
 
 ## Technology
 - [`Python V3.11+`](https://www.python.org/) as the main **programming langauge**.
